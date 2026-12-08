@@ -1,0 +1,10 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2490 unused STaRK val/test queries
+catalog: 957,175 products with titles (2s)
+teams: {'NFL': 35, 'NBA': 31, 'MLB': 31, 'NHL': 32, 'NCAA': 68}; NCAA sample ['Air Force Falcons', 'Alabama Crimson Tide', 'Appalachian State Mountaineers', 'Arkansas Razorbacks', 'Auburn Tigers', 'BYU Cougars', 'Baylor Bears', 'Boise State Broncos']
+tfidf: (957175, 793546) nnz=14,628,477 (16s)
+planned 500/2490, kept 138
+planned 1000/2490, kept 248
+planned 1500/2490, kept 367
+planned 2000/2490, kept 444
+heldout_top100: 513 queries, 51300 rows | N_soft 1938 {'brand': 1682, 'team': 116, 'gender': 108, 'model': 32} | N_hard 996 {'brand': 880, 'team': 50, 'gender': 43, 'model': 16, 'number': 7} | sources {'synthetic': 978, 'real': 18}

@@ -1,0 +1,73 @@
+train: 5910 queries, 5910 with P+ in catalog, 2390 with >=1 N_hard (1405 with N_soft)
+val: 1548 queries, 1548 with P+ in catalog, 672 with >=1 N_hard (466 with N_soft)
+val: sampled 200 queries with non-brand traps + 0 brand-only
+val_top100: 200 queries, 20000 rows
+test: 1642 queries, 1642 with P+ in catalog, 721 with >=1 N_hard (506 with N_soft)
+test: sampled 361 queries with non-brand traps + 139 brand-only
+test_top100: 500 queries, 50000 rows
+
+=== Section 4 checks ===
+[PASS] zero leakage: train/test query ids disjoint
+[PASS] top-100 integrity: 500 pools, sizes 100-100, positives/pool 1-1, negatives that are answers: 0
+[PASS] product mapping: empty titles 0; non-empty specs train 89.8% test 90.2%
+[PASS] swap validity: 5036 N_hard, 0 identical to P+
+train: N_hard by type {'brand': 2322, 'gender': 781, 'team': 433, 'number': 419, 'model': 195} | source {'synthetic': 4009, 'real': 141} | N_soft 2763 ({'brand': 2254, 'team': 354, 'model': 155})
+test: N_hard by type {'brand': 367, 'team': 159, 'gender': 157, 'number': 129, 'model': 74} | source {'synthetic': 836, 'real': 50} | N_soft 476 ({'brand': 288, 'team': 134, 'model': 54})
+
+=== 10 random (P+, N_soft, N_hard) triplets ===
+
+Q3061: Can you recommend a polyester men's jacket with dimensions approximately 10.8 x 8.6 x 2.9 inches? Water resistance is not a primary factor for me.
+  POS   CHAREX Men Lightweight Waterproof Coat Outdoor Hooded Rain Jacket Softshell  
+  HARD  CHAREX Women Lightweight Waterproof Coat Outdoor Hooded Rain Jacket Softshell  gender:men->women [synthetic]
+
+Q5316: What are the best easy-to-assemble Boardstacker storage racks that are ideal for displaying equipment?
+  POS   Boardstacker  
+  HARD  Independent  brand:Boardstacker->Independent [synthetic]
+  HARD  Santa Cruz  brand:Boardstacker->Santa Cruz [synthetic]
+
+Q3206: Can you suggest a fixed blade broadhead similar to the Slick Trick Broadhead 1" Standard 85 Gr 4 Pack, which has comparable field point performance and can deli
+  POS   Slick Trick 1" 4 Blade Standard 4pk  
+  SOFT  Slick Trick Broadhead 1" Standard 85 Gr 4 Pack  brand:Slick Trick-> [real]
+  SOFT  Slick Trick Broadhead 1-1/4 GT 2 Blades 100/125 Gr 4 Pack  brand:Slick Trick-> [real]
+  HARD  Slick Trick 2" 4 Blade Standard 8pk  number:1|4->2|8 [synthetic]
+  HARD  Huntingdoor 1" 4 Blade Standard 4pk  brand:Slick Trick->Huntingdoor [synthetic]
+
+Q3944: Looking for a long sleeve New England Patriots t-shirt in scrum style with a vintage logo. I'm really into the classic, rough-and-tumble look.
+  POS   '47 NFL Men's New England Patriots Retro Soft Cotton Long Sleeve T-Shirt by  
+  HARD  '47 NFL Men's Houston Texans Retro Soft Cotton Long Sleeve T-Shirt by  team:New England Patriots->Houston Texans [synthetic]
+  HARD  '47 NFL Men's Arizona Cardinals Retro Soft Cotton Long Sleeve T-Shirt by  team:New England Patriots->Arizona Cardinals [synthetic]
+
+Q570: Are there any hiking socks similar to SmartWool Men's Hike Light Crew Socks, that can be worn throughout the year?
+  POS   SmartWool Men's Hike Medium Crew  
+  HARD  SmartWool Women's Hike Medium Crew  gender:men's->women's [synthetic]
+  HARD  Adidas Men's Hike Medium Crew  brand:SmartWool->adidas [synthetic]
+
+Q8050: Is there a pair of Under Armour adult batting gloves with a unique Striker Camo design? I currently own an Under Armour UA Motive Neon Yellow in X-Large, and I'
+  POS   Under Armour Adult Yard Undeniable Batting Gloves  
+  HARD  Under Armour Youth Yard Undeniable Batting Gloves  gender:adult->youth [synthetic]
+  HARD  Majestic Adult Yard Undeniable Batting Gloves  brand:Under Armour->Majestic [synthetic]
+
+Q5000: Looking for ultra-soft microfiber pillowcases with the official NHL Tampa Bay Lightning logo. Any recommendations?
+  POS   NHL Tampa Bay Lightning Hockey Set of 2 Logo Pillow Cases  
+  SOFT  FATHEAD NHL Tampa Bay Lightning Logo  team:Tampa Bay Lightning-> [real]
+  SOFT  FATHEAD NHL Tampa Bay Lightning Logo Decal, Blue  team:Tampa Bay Lightning-> [real]
+  HARD  NHL Buffalo Sabres Hockey Set of 2 Logo Pillow Cases  team:Tampa Bay Lightning->Buffalo Sabres [real]
+  HARD  SPORTS COVERAGE Tampa Bay Lightning Hockey Set of 2 Logo Pillow Cases  brand:NHL->Sports Coverage [synthetic]
+
+Q7832: Is there a long sleeve shirt made by CCM that features the Chicago Blackhawks? I enjoy collecting hockey team merchandise.
+  POS   CCM Chicago Blackhawks Big Logo Tri-Blend T-Shirt  
+  HARD  CCM Columbus Blue Jackets Big Logo Tri-Blend T-Shirt  team:Chicago Blackhawks->Columbus Blue Jackets [synthetic]
+  HARD  MAJESTIC ATHLETIC Chicago Blackhawks Big Logo Tri-Blend T-Shirt  brand:CCM->Majestic Athletic [synthetic]
+
+Q8215: What are some lightweight, around 7 ounces, Red Plume men's compression sports shirts suitable for various types of workouts?
+  POS   Red Plume Men's Compression Sports Fitness Shirt Armor, Men Spider T-Shirt  
+  SOFT  Red Plume Men's Compression Fitness Shirt, men's wolverine sport T-shirts  brand:Red Plume-> [real]
+  SOFT  Red Plume Men's Sports Compression Bat Printing T-shirt  brand:Red Plume-> [real]
+  HARD  Red Plume Women's Compression Sports Fitness Shirt Armor, Men Spider T-Shirt  gender:men's->women's [synthetic]
+  HARD  TSLA Men's Compression Sports Fitness Shirt Armor, Men Spider T-Shirt  brand:Red Plume->TSLA [synthetic]
+
+Q7972: Could you suggest a pair of beautiful Green Bay Packers-themed earrings from the WinCraft brand as a gift for my grandmother who's a big Packers fan?
+  POS   Green Bay Packers Logo Dangle Earrings (Goldtone)  
+  SOFT  Green Bay Packers #1 Fan Foam Finger  team:Green Bay Packers-> [real]
+  SOFT  Green Bay Packers Fan Parking Sign  team:Green Bay Packers-> [real]
+  HARD  Baltimore Ravens Logo Dangle Earrings (Goldtone)  team:Green Bay Packers->Baltimore Ravens [synthetic]

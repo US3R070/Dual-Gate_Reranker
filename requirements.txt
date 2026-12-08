@@ -1,0 +1,10 @@
+# torch: install the CUDA build matching your GPU separately, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.4
+transformers>=4.44
+huggingface_hub>=0.24
+scikit-learn>=1.4
+pandas>=2.0
+pyarrow>=15
+numpy>=1.26
+tqdm>=4.66

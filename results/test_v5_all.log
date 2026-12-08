@@ -1,0 +1,40 @@
+W1204 03:14:36.786000 64332 site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 4088.47it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 3927.29it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 3011.15it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 3400.37it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 4190.83it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 3920.50it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 3666.35it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 3990.49it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 3141.37it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 3377.70it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 4137.02it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 3757.41it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 4770.07it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 3661.14it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 4637.76it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 4254.76it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 3986.11it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 3703.16it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 4328.10it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 4398.17it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 3934.94it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 4404.15it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 4280.07it/s]
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights: 100%|¢i¢i¢i¢i¢i¢i¢i¢i¢i¢i| 105/105 [00:00<00:00, 4063.12it/s]
+pools ['test_top100', 'heldout_top100']: 1013 queries | N_hard types all
+F5      ndcg@10 0.6001+-0.0039 | hard_in_top10 0.0866+-0.0014 | soft>hard 0.9414+-0.0028
+G5      ndcg@10 0.4730+-0.0036 | hard_in_top10 0.0553+-0.0037 | soft>hard 0.9712+-0.0022
+G5@0.65 ndcg@10 0.5416+-0.0055 | hard_in_top10 0.0878+-0.0048 | soft>hard 0.9600+-0.0023
+G5@0.45 ndcg@10 0.5890+-0.0023 | hard_in_top10 0.1328+-0.0051 | soft>hard 0.9403+-0.0034
+D5      ndcg@10 0.6123+-0.0026 | hard_in_top10 0.1312+-0.0051 | soft>hard 0.9475+-0.0015
+D5p     ndcg@10 0.6025+-0.0037 | hard_in_top10 0.0776+-0.0019 | soft>hard 0.9575+-0.0019
+Dveto   ndcg@10 0.6172+-0.0027 | hard_in_top10 0.1475+-0.0035 | soft>hard 0.9438+-0.0041
+  F5 - D5: ndcg@10 -0.0122 [-0.0263, +0.0012] n=1013 | hard_in_top10 -0.0446 [-0.0601, -0.0289] n=1013 | soft>hard -0.0062 [-0.0177, +0.0055] n=756
+  F5 - Dveto: ndcg@10 -0.0171 [-0.0314, -0.0033] n=1013 | hard_in_top10 -0.0609 [-0.0777, -0.0432] n=1013 | soft>hard -0.0025 [-0.0150, +0.0093] n=756
+  F5 - G5: ndcg@10 +0.1271 [+0.1074, +0.1465] n=1013 | hard_in_top10 +0.0313 [+0.0219, +0.0417] n=1013 | soft>hard -0.0299 [-0.0402, -0.0207] n=756
+  F5 - G5@0.65: ndcg@10 +0.0585 [+0.0416, +0.0747] n=1013 | hard_in_top10 -0.0012 [-0.0116, +0.0097] n=1013 | soft>hard -0.0187 [-0.0282, -0.0102] n=756
+  F5 - G5@0.45: ndcg@10 +0.0111 [-0.0018, +0.0245] n=1013 | hard_in_top10 -0.0462 [-0.0602, -0.0324] n=1013 | soft>hard +0.0011 [-0.0087, +0.0105] n=756
+  D5p - D5: ndcg@10 -0.0098 [-0.0138, -0.0056] n=1013 | hard_in_top10 -0.0537 [-0.0653, -0.0422] n=1013 | soft>hard +0.0100 [+0.0059, +0.0144] n=756
+  F5 - D5p: ndcg@10 -0.0024 [-0.0160, +0.0105] n=1013 | hard_in_top10 +0.0090 [-0.0032, +0.0208] n=1013 | soft>hard -0.0161 [-0.0272, -0.0056] n=756
